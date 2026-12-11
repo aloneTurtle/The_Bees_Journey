@@ -4,6 +4,15 @@ For version 2.0 series and later.
 
 ## Version 1.99.2.1 (Beta 2.1)
 
+### General
+
+* Support Wesnoth 1.19.29 through 1.20.
+* Remove all compatibility code for Wesnoth 1.19.13 and earlier.
+
+### Graphics and Music
+
+* Implement the moving wing animations created by Refumee.
+
 ### Units
 
 * Balancing Fire Bee and Sunshine Bee.
