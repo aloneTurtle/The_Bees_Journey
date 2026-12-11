@@ -207,17 +207,17 @@ function wesnoth.wml_actions.show_campaign_help(cfg)
 		)
 		add_page( _"Character AMLAs",
 			form_text( _"Several characters (and possibly all player units eventually?) in this campaign have their respective AMLAs.") ..
-			form_text( _"Still under construction ― I aim to make the list available here once ready.")
+			form_text( _"Still under construction — I aim to make the list available here once ready.")
 		)
 		add_page( _"Items and Easter Eggs",
 			form_text( _"List of all items and Easter eggs during the campaign.") ..
-			form_scls( _"S2 ― Skirmish at Sea", _"You can earn gold for each enemy leader you defeat.") ..
-			form_scls( _"S3 ― Honey Meets Darkness", _"There is a bow (12×3) beyond the swamp. It can be used by a unit except a drone.") ..
-			form_scls( _"S4 ― To the Voyage", _"There is an allied elven lord (Clovis) hiding in one of the villages. Also, let Kaldyn head towards the lake.") ..
-			form_scls( _"S5 ― Arrival at Lagos Island", _"There is an enemy soldier guarding the gold.") ..
-			form_scls( _"S6 ― The Winter", _"There is an allied little caterpillar (Imorin) hiding in the lair.") ..
-			form_scls( _"S7 ― Rescue the Ninjas", _"There is a ring that grants the skirmisher ability. Also, defeating Kushark with Dragochan grants a special bonus.") ..
-			form_scls( _"S9 ― Reunion", _"Defeating the enemy leader grants a buckler usable from the next scenario on.") ..
+			form_scls( _"S2 — Skirmish at Sea", _"You can earn gold for each enemy leader you defeat.") ..
+			form_scls( _"S3 — Honey Meets Darkness", _"There is a bow (12×3) beyond the swamp. It can be used by a unit except a drone.") ..
+			form_scls( _"S4 — To the Voyage", _"There is an allied elven lord (Clovis) hiding in one of the villages. Also, let Kaldyn head towards the lake.") ..
+			form_scls( _"S5 — Arrival at Lagos Island", _"There is an enemy soldier guarding the gold.") ..
+			form_scls( _"S6 — The Winter", _"There is an allied little caterpillar (Imorin) hiding in the lair.") ..
+			form_scls( _"S7 — Rescue the Ninjas", _"There is a ring that grants the skirmisher ability. Also, defeating Kushark with Dragochan grants a special bonus.") ..
+			form_scls( _"S9 — Reunion", _"Defeating the enemy leader grants a buckler usable from the next scenario on.") ..
 			form_text( _"See also achievements.")
 		)
 		add_page( _"Feedback or Bug Reports",
