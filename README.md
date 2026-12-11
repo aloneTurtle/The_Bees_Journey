@@ -17,7 +17,7 @@ Currently, I am reworking it aiming for version 2.0. While the timing is still u
 
 ### Installation
 
-You can now get it from the Wesnoth **1.19** add-ons server! Or clone from this repository. Feedback thread is [here](https://r.wesnoth.org/t60376).
+You can now get it from the Wesnoth **1.20** add-ons server! Or clone from this repository. Feedback thread is [here](https://r.wesnoth.org/t60376).
 
 Keep in mind that this is still in the development stage and remains incomplete.
 
