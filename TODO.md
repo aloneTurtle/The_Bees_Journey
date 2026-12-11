@@ -1,4 +1,4 @@
-# The Bee’s Journey - To-Do List
+# The Bee's Journey - To-Do List
 
 A (miscellaneous) list of tasks that should be prioritized.
 

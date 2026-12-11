@@ -1,6 +1,4 @@
-# The Bee’s Journey - Changelog
-
-![Campaign GIF](https://github.com/aloneTurtle/The_Bees_Journey/blob/main/images/bees.gif)
+# The Bee's Journey - Changelog
 
 For version 2.0 series and later.
 
