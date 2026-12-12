@@ -23,3 +23,4 @@ A (miscellaneous) list of tasks that should be prioritized.
 * Consider making the music directory a separate package.
 * Update several documents.
 * Replace all `passive_leader=yes` with better code.
+* Implement Renlie's art for the custom race.
